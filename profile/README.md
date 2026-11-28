@@ -8,8 +8,8 @@ Status: early development. The backend is in progress; the other repositories ar
 
 ## Repositories
 
-- [docs](https://gitlab.com/m4teusz-korzeniowski/gtfs-platform/docs) — the domain and the product: what is built and why.
-- [backend](https://gitlab.com/m4teusz-korzeniowski/gtfs-platform/backend) — the backend: the `gtfs-api` application, a Java and Spring Boot API serving stops, routes and departures from GTFS and GTFS-RT.
-- [mobile](https://gitlab.com/m4teusz-korzeniowski/gtfs-platform/mobile) — the Android app in Kotlin, consuming the backend API.
-- [infra](https://gitlab.com/m4teusz-korzeniowski/gtfs-platform/infra) — VPS setup and deployment.
-- [ai-workspace](https://gitlab.com/m4teusz-korzeniowski/gtfs-platform/ai-workspace) — the rules and tools AI agents share across all repositories.
+- [docs](https://github.com/gtfs-platform/docs) — the domain and the product: what is built and why.
+- [backend](https://github.com/gtfs-platform/backend) — the backend: the `gtfs-api` application, a Java and Spring Boot API serving stops, routes and departures from GTFS and GTFS-RT.
+- [mobile](https://github.com/gtfs-platform/mobile) — the Android app in Kotlin, consuming the backend API.
+- [infra](https://github.com/gtfs-platform/infra) — VPS setup and deployment.
+- [ai-workspace](https://github.com/gtfs-platform/ai-workspace) — the rules and tools AI agents share across all repositories.
